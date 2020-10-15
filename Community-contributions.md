@@ -180,7 +180,7 @@ _Takeaway: Avoid characterising any type of participation in a design system pro
 
 * Defect fix > Small enhancement > Large enhancement > New feature
 
-ADD DAVE'S IMAGES HERE
+![](https://miro.medium.com/max/2000/1*HBTpoCW3ba4mgRQ1fmFthQ.png)
 
 * A fix of a defect. While mostly relevant to code (like an IE11 bug), this also extends to an erroneous Sketch library symbol label or doc site’s guideline.
 * A small enhancement where an architecture otherwise remains stable, such as adding an alert color (orange for “new”) to an existing set (red for “error,” green for “success,” and so on).
@@ -188,9 +188,7 @@ ADD DAVE'S IMAGES HERE
 * A new feature is self evident, such as adding a new alert component.
 ### Approach Small and Large Differently
 
-ADD DAVE'S IMAGES HERE
-
-
+![](https://miro.medium.com/max/2000/1*b7wra5wee-2eEmgNY5r03A.png)
 
 ## Contributions to Design Systems
 https://medium.com/eightshapes-llc/contributions-to-design-systems-89261a9363d8
