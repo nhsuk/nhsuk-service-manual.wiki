@@ -256,4 +256,4 @@ Maintainers are members of the community who are committed to the success of ind
 * Close and merge GitHub pull requests
 
 ## Blog posts
-[Design systems: 5 lessons in enabling contribution](https://amyhupe.co.uk/articles/5-lessons-on-enabling-design-system-contribution/) - By Amy Hupe
+* [Design systems: 5 lessons in enabling contribution](https://amyhupe.co.uk/articles/5-lessons-on-enabling-design-system-contribution/) - By Amy Hupe
