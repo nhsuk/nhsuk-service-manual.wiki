@@ -41,7 +41,7 @@ Carbon’s what’s happening is a great example of the importance of communit
 * Contributor should attend the session for context and understanding
 * After the session, review recommendations and meet with the design system team to decide what work should be done before publication
 
-###Publishing
+### Publishing
 * Prepare to publish the contribution
 * Publish the contribution
 * Let the community know - _does the sharing of contributors and contributions encourage contributing?_
