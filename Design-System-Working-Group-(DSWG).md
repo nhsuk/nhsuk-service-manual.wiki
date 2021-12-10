@@ -22,7 +22,7 @@ The **next session is planned for mid-January 2022**.
 
 # Previous sessions
 
-Proposals, key discussion points and votes from previous group sessions.
+Proposals, discussion points, votes and next steps from previous group sessions.
 
 ## December 2021
 
