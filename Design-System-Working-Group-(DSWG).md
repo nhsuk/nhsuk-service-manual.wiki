@@ -46,7 +46,7 @@ Votes:
 * 0 - Not right now
 
 Next steps:
-* Service manual team to investigate what tech stacks a range of NHS services use to see if there are any technical constraints that would prevent services following the drafted URL guidance. @DomBaker is this something you'd be able to ask the developer community about?
+* Service manual team to investigate what tech stacks a range of NHS services use to see if there are any technical constraints that would prevent services following the drafted URL guidance
 * Service manual team to prototype the guidance within the service manual so a visualisation can be presented at the next DSWG session
 
 ### [Text-alignment](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/297)
