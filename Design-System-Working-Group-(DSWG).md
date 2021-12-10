@@ -28,7 +28,7 @@ Proposals, key discussion points and votes from previous group sessions.
 
 Host: Henry Cookson
 
-### URL guidance
+### [URL standards](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/265/)
 
 Key contributor: Ben Cullimore
 
@@ -49,7 +49,7 @@ Next steps:
 * Service manual team to investigate what tech stacks a range of NHS services use to see if there are any technical constraints that would prevent services following the drafted URL guidance. @DomBaker is this something you'd be able to ask the developer community about?
 * Service manual team to prototype the guidance within the service manual so a visualisation can be presented at the next DSWG session
 
-### Text-alignment
+### [Text-alignment](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/297)
 
 Key contributors: Sam Saw, Sara Wilcox, Daniel Johnston
 
