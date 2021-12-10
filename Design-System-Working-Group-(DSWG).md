@@ -35,7 +35,7 @@ Key contributor: Ben Cullimore
 Discussion points:
 * Needs qualitative evidence to proceed
 * Be clear why vanity URLs and full URLs are different use cases (camel and non camel case), which is why they have distinct guidance
-* Are there any hosting constraints that NHS services may face when following this guidance. @mcheung-nhs mentioned certain operating systems of servers may prevent certain URL formats to be created
+* Are there any hosting constraints that NHS services may face when following this guidance? Michael Cheung mentioned certain operating systems of servers may prevent certain URL formats to be created
 * RNIB on Twitter shared some guidance on camel case being a good format for screen readers
 * General rule for new guidance added to the service manual is that we don't apply things retrospectively so no need for teams to adjust URLs unless doing new work
 
