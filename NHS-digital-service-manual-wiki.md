@@ -1,3 +1,1 @@
-# Welcome to the NHS digital service manual wiki!
-
-We store information here about work done to maintain the NHS digital service manual.
+We store information here about work done to maintain the [NHS digital service manual](https://service-manual.nhs.uk/).
