@@ -1,7 +1,7 @@
 # What the DSWG is
 
 A community group that meets:
-* every month
+* every month 
 
 or
 
