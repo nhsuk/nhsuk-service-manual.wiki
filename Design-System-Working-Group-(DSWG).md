@@ -18,7 +18,7 @@ If you are not part of the group but want to join, [get in touch](https://servic
 
 # Next session
 
-The **next session is planned for mid-January 2022**.
+The **next session is planned for late January 2022**.
 
 # Previous sessions
 
