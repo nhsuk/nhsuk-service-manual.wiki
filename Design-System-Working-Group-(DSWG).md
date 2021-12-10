@@ -28,6 +28,8 @@ Proposals, discussion points, votes and next steps from previous group sessions.
 
 Host: Henry Cookson
 
+Find the [December 2021 slides](https://docs.google.com/presentation/d/1mJRoUm9Ml_7nwYYXPT-rU7bn8Ru0VsBWBj2rU1Ok7mM/edit?usp=sharing) used during the session.
+
 ### [URL standards](https://github.com/nhsuk/nhsuk-service-manual-community-backlog/issues/265/)
 
 Key contributor: Ben Cullimore
