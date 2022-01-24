@@ -1,3 +1,10 @@
+# An update on the Design System Working Group
+
+The service manual team will be running a reduced service until at least early April 2022. This is so that team members can support other services such as the national booking service for vaccinations. This means the Design System Working Group will be paused for now.
+
+***
+
+
 # What the group is
 
 A community group that meets **every month** or, when there are enough well-formed proposals (decided by the [service manual team](https://service-manual.nhs.uk/service-manual-team) to require a session).
@@ -18,7 +25,7 @@ If you are not part of the group but want to join, [get in touch](https://servic
 
 # Next session
 
-The **next session is planned for late January 2022**.
+The Design System Working Group has been paused for now.
 
 # Previous sessions
 
